@@ -1,0 +1,11 @@
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/bin/Debug/net8.0/DebugMe.Shared.deps.json
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/bin/Debug/net8.0/DebugMe.Shared.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/bin/Debug/net8.0/DebugMe.Shared.pdb
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.AssemblyInfoInputs.cache
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.AssemblyInfo.cs
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.csproj.CoreCompileInputs.cache
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/refint/DebugMe.Shared.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.pdb
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/ref/DebugMe.Shared.dll

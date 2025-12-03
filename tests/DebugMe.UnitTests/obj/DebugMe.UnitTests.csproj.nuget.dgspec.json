@@ -1,0 +1,411 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/selim/Bureau/DebugMe/tests/DebugMe.UnitTests/DebugMe.UnitTests.csproj": {}
+  },
+  "projects": {
+    "/home/selim/Bureau/DebugMe/src/DebugMe.API/DebugMe.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/selim/Bureau/DebugMe/src/DebugMe.API/DebugMe.API.csproj",
+        "projectName": "DebugMe.API",
+        "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.API/DebugMe.API.csproj",
+        "packagesPath": "/home/selim/.nuget/packages/",
+        "outputPath": "/home/selim/Bureau/DebugMe/src/DebugMe.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/selim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj"
+              },
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj"
+              },
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Elastic.Clients.Elasticsearch": {
+              "target": "Package",
+              "version": "[9.2.2, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Caching.StackExchangeRedis": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            },
+            "Swashbuckle.AspNetCore.Annotations": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj",
+        "projectName": "DebugMe.Core",
+        "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj",
+        "packagesPath": "/home/selim/.nuget/packages/",
+        "outputPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/selim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.CodeAnalysis.CSharp": {
+              "target": "Package",
+              "version": "[4.5.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Identity.Stores": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "OpenAI": {
+              "target": "Package",
+              "version": "[2.7.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj",
+        "projectName": "DebugMe.Infrastructure",
+        "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj",
+        "packagesPath": "/home/selim/.nuget/packages/",
+        "outputPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/selim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj"
+              },
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Elastic.Clients.Elasticsearch": {
+              "target": "Package",
+              "version": "[9.2.2, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj",
+        "projectName": "DebugMe.Shared",
+        "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/DebugMe.Shared.csproj",
+        "packagesPath": "/home/selim/.nuget/packages/",
+        "outputPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/selim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/selim/Bureau/DebugMe/tests/DebugMe.UnitTests/DebugMe.UnitTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/selim/Bureau/DebugMe/tests/DebugMe.UnitTests/DebugMe.UnitTests.csproj",
+        "projectName": "DebugMe.UnitTests",
+        "projectPath": "/home/selim/Bureau/DebugMe/tests/DebugMe.UnitTests/DebugMe.UnitTests.csproj",
+        "packagesPath": "/home/selim/.nuget/packages/",
+        "outputPath": "/home/selim/Bureau/DebugMe/tests/DebugMe.UnitTests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/selim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/selim/Bureau/DebugMe/src/DebugMe.API/DebugMe.API.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.API/DebugMe.API.csproj"
+              },
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Core/DebugMe.Core.csproj"
+              },
+              "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj": {
+                "projectPath": "/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/DebugMe.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentAssertions": {
+              "target": "Package",
+              "version": "[8.8.0, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[18.0.1, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.72, )"
+            },
+            "coverlet.collector": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.4, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.4.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.4.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

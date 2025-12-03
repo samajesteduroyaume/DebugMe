@@ -1,0 +1,15 @@
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/bin/Debug/net8.0/DebugMe.Core.deps.json
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/bin/Debug/net8.0/DebugMe.Core.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/bin/Debug/net8.0/DebugMe.Core.pdb
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/bin/Debug/net8.0/DebugMe.Shared.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/bin/Debug/net8.0/DebugMe.Shared.pdb
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.csproj.AssemblyReference.cache
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.AssemblyInfoInputs.cache
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.AssemblyInfo.cs
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.csproj.CoreCompileInputs.cache
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.csproj.CopyComplete
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/refint/DebugMe.Core.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.pdb
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/ref/DebugMe.Core.dll
