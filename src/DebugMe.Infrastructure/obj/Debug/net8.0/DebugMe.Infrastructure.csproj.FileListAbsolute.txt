@@ -17,3 +17,4 @@
 /home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/obj/Debug/net8.0/ref/DebugMe.Infrastructure.dll
 /home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/bin/Debug/net8.0/DebugMe.Infrastructure.runtimeconfig.json
 /home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/obj/Debug/net8.0/DebugMe.Infrastructure.genruntimeconfig.cache
+/home/selim/Bureau/DebugMe/src/DebugMe.Infrastructure/obj/Debug/net8.0/DebugMe.Infrastructure.sourcelink.json

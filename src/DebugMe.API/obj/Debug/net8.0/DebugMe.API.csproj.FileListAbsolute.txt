@@ -132,3 +132,4 @@
 /home/selim/Bureau/DebugMe/src/DebugMe.API/bin/Debug/net8.0/StackExchange.Redis.dll
 /home/selim/Bureau/DebugMe/src/DebugMe.API/bin/Debug/net8.0/Elastic.Clients.Elasticsearch.dll
 /home/selim/Bureau/DebugMe/src/DebugMe.API/bin/Debug/net8.0/Elastic.Transport.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.API/obj/Debug/net8.0/DebugMe.API.sourcelink.json

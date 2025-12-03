@@ -9,3 +9,4 @@
 /home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/refint/DebugMe.Shared.dll
 /home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.pdb
 /home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/ref/DebugMe.Shared.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Shared/obj/Debug/net8.0/DebugMe.Shared.sourcelink.json

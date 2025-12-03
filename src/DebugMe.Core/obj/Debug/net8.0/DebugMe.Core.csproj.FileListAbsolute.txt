@@ -13,3 +13,4 @@
 /home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/refint/DebugMe.Core.dll
 /home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.pdb
 /home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/ref/DebugMe.Core.dll
+/home/selim/Bureau/DebugMe/src/DebugMe.Core/obj/Debug/net8.0/DebugMe.Core.sourcelink.json

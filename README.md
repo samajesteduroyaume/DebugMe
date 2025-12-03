@@ -103,7 +103,7 @@ src/
 
 ### Services Clés
 -   **RoslynAnalysisService** : Analyse syntaxique du code C#.
--   **OpenAiAnalysisService** : Intégration avec l'API OpenAI.
+-   **MistralAnalysisService** : Intégration avec l'API Mistral AI.
 -   **CachedCodeAnalysisService** : Décorateur pour la mise en cache Redis.
 -   **ElasticsearchService** : Indexation et recherche de bugs.
 
@@ -127,4 +127,4 @@ Les contributions sont les bienvenues ! Veuillez suivre ces étapes :
 ## 📄 Licence
 
 Distribué sous la licence MIT. Voir `LICENSE` pour plus d'informations.
-# DebugMe
+
